@@ -43,7 +43,18 @@ window.GRAMMAR_CATALOG = [
       { id: "04", title: "School Festival Preparation", level: "Middle" },
       { id: "05", title: "At the Airport", level: "Hard" }
     ]
-  }
+  },
+  {
+  id: "quantifiers",
+  title: "Quantifiers (数量表現)",
+  folder: "assets/quantifiers",
+  sets: [
+    { id: "01", title: "Farmers' Market", level: "Easy"},
+    { id: "02", title: "Charity Marathon", level: "Middle"},
+    { id: "03", title: "Science Museum", level: "Middle"},
+    { id: "04", title: "Music Festival", level: "Hard"}
+  ]
+}
 
   /* Example of a future topic (remove the surrounding comment and add a comma after the topic above):
   ,{
